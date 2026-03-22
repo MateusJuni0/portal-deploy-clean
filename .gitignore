@@ -1,0 +1,23 @@
+node_modules/
+.next/
+dist/
+.vercel/
+# Secrets — nunca versionar (ERRO 47)
+.env
+.env.*
+*.env
+*.env.json
+secrets.json
+credentials.json
+# Build artifacts
+.turbo/
+out/
+build/
+# OS
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+logs/
+
+.vercel
